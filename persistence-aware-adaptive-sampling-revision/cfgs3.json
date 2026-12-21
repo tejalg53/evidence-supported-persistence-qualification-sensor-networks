@@ -1,0 +1,65 @@
+{
+ "ORIG": {
+  "K": 2
+ },
+ "V-BO-K2": {
+  "K": 2,
+  "nct": 1,
+  "ind": "var"
+ },
+ "V-QD-K1": {
+  "K": 1,
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "V-QD-K3": {
+  "K": 3,
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "V-QD-K3P": {
+  "K": 3,
+  "probe": 1,
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "V-QD-ESm": {
+  "K": 1,
+  "integrity": "noworse",
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "V-QD-ESh": {
+  "K": 1,
+  "integrity": "noworse",
+  "dev": "med3",
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "PROPOSED": {
+  "K": 3,
+  "K_up": 1,
+  "K_dn": 3,
+  "integrity": "noworse",
+  "dev": "med3",
+  "probe": 1,
+  "nct": 1,
+  "ind": "var",
+  "policy": "quiescence"
+ },
+ "F-PROPOSED": {
+  "K": 3,
+  "K_up": 1,
+  "K_dn": 3,
+  "integrity": "noworse",
+  "dev": "med3",
+  "probe": 1,
+  "nct": 1,
+  "policy": "quiescence"
+ }
+}
